@@ -1,0 +1,11 @@
+{
+ "attempts": 1,
+ "claimed_at": "2026-12-01T00:01:10+03:00",
+ "claimed_by": "pc",
+ "key": "SRC_PROGRAM_MISSING:basiskele:2026-12",
+ "lease_until": "2026-12-01T00:01:55+03:00",
+ "message_id": null,
+ "note": null,
+ "sent_at": null,
+ "status": "claimed"
+}
