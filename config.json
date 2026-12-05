@@ -22,6 +22,7 @@
      "id": "y",
      "name": "Yetişkin",
      "people": 4,
+     "preferred_row": "D",
      "rule": {
       "days": null,
       "exclude_dates": [],
