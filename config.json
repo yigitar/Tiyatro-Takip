@@ -21,7 +21,7 @@
      "allow_scattered": false,
      "id": "y",
      "name": "Yetişkin",
-     "people": 2,
+     "people": 4,
      "rule": {
       "days": null,
       "exclude_dates": [],
