@@ -4,8 +4,8 @@
  "claimed_by": "pc",
  "key": "DAY_BEFORE:18934987",
  "lease_until": "2026-12-06T10:02:11+03:00",
- "message_id": null,
+ "message_id": 157,
  "note": null,
- "sent_at": null,
- "status": "claimed"
+ "sent_at": "2026-12-06T10:01:27+03:00",
+ "status": "sent"
 }
