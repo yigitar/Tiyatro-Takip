@@ -1,0 +1,11 @@
+{
+ "attempts": 1,
+ "claimed_at": "2026-12-06T09:51:00+03:00",
+ "claimed_by": "pc",
+ "key": "OPENING_SOON:18934986",
+ "lease_until": "2026-12-06T09:51:45+03:00",
+ "message_id": null,
+ "note": null,
+ "sent_at": null,
+ "status": "claimed"
+}
