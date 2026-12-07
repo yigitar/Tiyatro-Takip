@@ -1,0 +1,13 @@
+{
+ "attempts": 1,
+ "claimed_at": "2026-12-07T10:07:27+03:00",
+ "claimed_by": "pc",
+ "key": "ON_SALE:18934987",
+ "lease_until": "2026-12-07T10:08:12+03:00",
+ "message_id": null,
+ "note": null,
+ "reason": "no_seats:414/475",
+ "sent_at": null,
+ "status": "suppressed",
+ "suppressed_at": "2026-12-07T10:07:27+03:00"
+}
