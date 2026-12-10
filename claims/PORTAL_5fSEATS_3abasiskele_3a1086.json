@@ -1,0 +1,11 @@
+{
+ "attempts": 1,
+ "claimed_at": "2026-12-10T20:29:27+03:00",
+ "claimed_by": "pc",
+ "key": "PORTAL_SEATS:basiskele:1086",
+ "lease_until": "2026-12-10T20:30:12+03:00",
+ "message_id": null,
+ "note": null,
+ "sent_at": null,
+ "status": "claimed"
+}
