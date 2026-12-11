@@ -4,8 +4,8 @@
  "claimed_by": "pc",
  "key": "PORTAL_SEATS:basiskele:1086",
  "lease_until": "2026-12-11T13:15:16+03:00",
- "message_id": null,
+ "message_id": 174,
  "note": null,
- "sent_at": null,
- "status": "claimed"
+ "sent_at": "2026-12-11T13:14:34+03:00",
+ "status": "sent"
 }
