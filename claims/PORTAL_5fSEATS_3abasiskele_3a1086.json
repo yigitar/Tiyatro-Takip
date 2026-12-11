@@ -1,11 +1,11 @@
 {
- "attempts": 5,
- "claimed_at": "2026-12-11T17:31:21+03:00",
+ "attempts": 6,
+ "claimed_at": "2026-12-11T18:11:30+03:00",
  "claimed_by": "github",
  "key": "PORTAL_SEATS:basiskele:1086",
- "lease_until": "2026-12-11T17:32:06+03:00",
- "message_id": 176,
+ "lease_until": "2026-12-11T18:12:15+03:00",
+ "message_id": null,
  "note": null,
- "sent_at": "2026-12-11T17:31:24+03:00",
- "status": "sent"
+ "sent_at": null,
+ "status": "claimed"
 }
