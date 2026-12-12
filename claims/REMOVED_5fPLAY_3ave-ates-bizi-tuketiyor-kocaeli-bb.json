@@ -1,0 +1,11 @@
+{
+ "attempts": 1,
+ "claimed_at": "2026-12-12T20:56:17+03:00",
+ "claimed_by": "github",
+ "key": "REMOVED_PLAY:ve-ates-bizi-tuketiyor-kocaeli-bb",
+ "lease_until": "2026-12-12T20:57:02+03:00",
+ "message_id": null,
+ "note": null,
+ "sent_at": null,
+ "status": "claimed"
+}
