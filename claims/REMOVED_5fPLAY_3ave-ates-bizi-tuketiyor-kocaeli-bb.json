@@ -4,8 +4,8 @@
  "claimed_by": "github",
  "key": "REMOVED_PLAY:ve-ates-bizi-tuketiyor-kocaeli-bb",
  "lease_until": "2026-12-12T20:57:02+03:00",
- "message_id": null,
+ "message_id": 182,
  "note": null,
- "sent_at": null,
- "status": "claimed"
+ "sent_at": "2026-12-12T20:56:18+03:00",
+ "status": "sent"
 }
