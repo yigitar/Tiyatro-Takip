@@ -1,11 +1,11 @@
 {
- "attempts": 5,
- "claimed_at": "2026-12-15T17:50:16+03:00",
+ "attempts": 6,
+ "claimed_at": "2026-12-15T17:55:21+03:00",
  "claimed_by": "pc",
  "key": "ON_SALE:18934985",
- "lease_until": "2026-12-15T17:51:01+03:00",
- "message_id": 189,
+ "lease_until": "2026-12-15T17:56:06+03:00",
+ "message_id": null,
  "note": null,
- "sent_at": "2026-12-15T17:50:18+03:00",
- "status": "sent"
+ "sent_at": null,
+ "status": "claimed"
 }
