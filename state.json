@@ -1211,7 +1211,7 @@
    "version": 1
   },
   "fetch_fail_since": "2026-11-20T09:50:53.423296+03:00",
-  "fetch_fail_streak": 7648,
+  "fetch_fail_streak": 7649,
   "last_daily": "2026-11-19",
   "last_daily_at": "2026-11-19T12:21:24.836744+03:00",
   "last_scan": "2026-12-16T19:05:53.283281+03:00"
@@ -1727,7 +1727,7 @@
    "empty": false,
    "events": {
     "1087": {
-     "closed_seen_at": "2026-12-16T19:11:00.678242+03:00",
+     "closed_seen_at": "2026-12-16T19:16:01.957992+03:00",
      "date": "18.12.2026",
      "first_seen": "2026-12-14T12:20:54.595862+03:00",
      "free": 0,
@@ -1758,7 +1758,7 @@
    ],
    "last_change": "2026-12-15T00:00:54.370936+03:00",
    "last_changed_alert": "2026-11-18T15:50:53.965287+03:00",
-   "last_check": "2026-12-16T19:11:00.678242+03:00",
+   "last_check": "2026-12-16T19:16:01.957992+03:00",
    "lines": [
     "ABİ BENİ EVERSENE · 18.12 20:00 · Türkiye Yüzyılı Gençlik Merkezi · DOLU 590/590"
    ],
@@ -1777,7 +1777,7 @@
    "genre": "",
    "id": "bkp1087",
    "kind": "",
-   "last_seen": "2026-12-16T19:11:00.678242+03:00",
+   "last_seen": "2026-12-16T19:16:01.957992+03:00",
    "opens_at": null,
    "opens_pending": false,
    "portal_announced": true,
@@ -1796,8 +1796,8 @@
    "error": null,
    "items_count": 9,
    "last_change_at": "2026-11-17T17:32:54.435475+03:00",
-   "last_check_at": "2026-12-16T19:11:00.678242+03:00",
-   "last_ok_at": "2026-12-16T19:11:00.678242+03:00",
+   "last_check_at": "2026-12-16T19:16:01.957992+03:00",
+   "last_ok_at": "2026-12-16T19:16:01.957992+03:00",
    "name": "Başiskele Belediyesi",
    "ok": true,
    "warning": "Program haberi bulunamadı (başlık değişmiş olabilir)"
@@ -1807,7 +1807,7 @@
    "error": "FetchError",
    "items_count": 5,
    "last_change_at": "2026-11-20T00:10:54.392953+03:00",
-   "last_check_at": "2026-12-16T19:11:00.678242+03:00",
+   "last_check_at": "2026-12-16T19:16:01.957992+03:00",
    "last_ok_at": "2026-11-20T09:45:53.148374+03:00",
    "name": "Biletinial",
    "ok": false
@@ -1817,7 +1817,7 @@
    "error": "FetchError",
    "items_count": 0,
    "last_change_at": "2026-11-28T14:00:58.195065+03:00",
-   "last_check_at": "2026-12-16T19:11:00.678242+03:00",
+   "last_check_at": "2026-12-16T19:16:01.957992+03:00",
    "last_ok_at": "2026-12-16T19:05:53.283281+03:00",
    "name": "VKV Ford Otosan Gölcük",
    "ok": false
