@@ -120,6 +120,7 @@
   "PORTAL_SEATS:basiskele:1087:2": "2026-12-17T18:35:54.059919+03:00",
   "PORTAL_SEATS:basiskele:1087:3": "2026-12-18T12:35:58.845832+03:00",
   "PORTAL_SEATS:basiskele:1087:4": "2026-12-18T16:16:00.474671+03:00",
+  "PORTAL_SEATS:basiskele:1087:5": "2026-12-18T17:15:23.724769+03:00",
   "REMOVED_PLAY:hic-kimsenin-oykusu-kocaeli-buyuksehir-sehir-tiyatrolari": "2026-12-16T20:15:55.151414+03:00",
   "REMOVED_PLAY:unutmak-kocaeli-bb": "2026-11-17T20:37:25.808530+03:00",
   "REMOVED_PLAY:ve-ates-bizi-tuketiyor-kocaeli-bb": "2026-12-12T20:55:52.561598+03:00",
@@ -1259,6 +1260,16 @@
    "text": "ABİ BENİ EVERSENE (18 Ara 20:00) — doldu (DOLU 590/590)",
    "title": "ABİ BENİ EVERSENE",
    "ts": "2026-12-18T16:40:56.350773+03:00"
+  },
+  {
+   "key": "PORTAL_SEATS:basiskele:1087:5",
+   "kind": "PORTAL_SEATS",
+   "row": "bkp1087",
+   "source": "basiskele",
+   "start": "2026-12-18T20:00:00+03:00",
+   "text": "ABİ BENİ EVERSENE (18 Ara 20:00) — yer açıldı: 2 boş",
+   "title": "ABİ BENİ EVERSENE",
+   "ts": "2026-12-18T17:15:23.724769+03:00"
   }
  ],
  "meta": {
@@ -1306,10 +1317,10 @@
    "version": 1
   },
   "fetch_fail_since": "2026-11-20T09:50:53.423296+03:00",
-  "fetch_fail_streak": 8208,
+  "fetch_fail_streak": 8209,
   "last_daily": "2026-11-19",
   "last_daily_at": "2026-11-19T12:21:24.836744+03:00",
-  "last_scan": "2026-12-18T17:10:59.033510+03:00"
+  "last_scan": "2026-12-18T17:15:23.724769+03:00"
  },
  "outbox": [],
  "plays": {
@@ -1329,7 +1340,7 @@
    "duration_min": 45,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 8089,
+   "fail_streak": 8090,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Çocuk Oyunu",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1421,7 +1432,7 @@
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Yetişkin Oyunu",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
-   "missing_count": 503,
+   "missing_count": 504,
    "price_from": 35.0,
    "removed": true,
    "sessions": {
@@ -1492,7 +1503,7 @@
    "duration_min": 60,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 8089,
+   "fail_streak": 8090,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Fantastik",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1558,7 +1569,7 @@
    "duration_min": 130,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 8089,
+   "fail_streak": 8090,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Komedi",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1680,7 +1691,7 @@
    "duration_min": null,
    "ever_opened": true,
    "fail_since": "2026-11-17T20:05:54.412917+03:00",
-   "fail_streak": 7748,
+   "fail_streak": 7749,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Dram",
    "last_seen": "2026-11-17T20:00:55.750322+03:00",
@@ -1756,7 +1767,7 @@
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Dram",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
-   "missing_count": 1613,
+   "missing_count": 1614,
    "price_from": 35.0,
    "removed": true,
    "sessions": {
@@ -1825,15 +1836,15 @@
      "closed_seen_at": "2026-12-18T17:10:59.033510+03:00",
      "date": "18.12.2026",
      "first_seen": "2026-12-14T12:20:54.595862+03:00",
-     "free": 0,
+     "free": 2,
      "id": "1087",
-     "last_seats_alert": "2026-12-18T16:16:00.474671+03:00",
+     "last_seats_alert": "2026-12-18T17:15:23.724769+03:00",
      "present": true,
      "rec_id": "bkp1087",
-     "reserved": 590,
-     "seats_count": 4,
+     "reserved": 588,
+     "seats_count": 5,
      "start": "2026-12-18T20:00:00+03:00",
-     "status": "full",
+     "status": "open",
      "time": "20:00",
      "title": "ABİ BENİ EVERSENE",
      "total": 590,
@@ -1848,16 +1859,16 @@
    ],
    "items": [
     {
-     "info": "ABİ BENİ EVERSENE · 18.12 20:00 · Türkiye Yüzyılı Gençlik Merkezi · DOLU 590/590",
+     "info": "ABİ BENİ EVERSENE · 18.12 20:00 · Türkiye Yüzyılı Gençlik Merkezi · boş 2/590",
      "title": "ABİ BENİ EVERSENE",
      "url": "https://rezervasyon.basiskele.bel.tr/etkinlik-d/0/1087/abi-beni-eversene.aspx"
     }
    ],
    "last_change": "2026-12-18T10:00:59.613297+03:00",
    "last_changed_alert": "2026-11-18T15:50:53.965287+03:00",
-   "last_check": "2026-12-18T17:10:59.033510+03:00",
+   "last_check": "2026-12-18T17:15:23.724769+03:00",
    "lines": [
-    "ABİ BENİ EVERSENE · 18.12 20:00 · Türkiye Yüzyılı Gençlik Merkezi · DOLU 590/590"
+    "ABİ BENİ EVERSENE · 18.12 20:00 · Türkiye Yüzyılı Gençlik Merkezi · boş 2/590"
    ],
    "mode": "structured",
    "name": "Başiskele Belediyesi rezervasyon",
@@ -1870,11 +1881,11 @@
    "audience": "Yetişkin",
    "first_seen": "2026-12-14T12:20:54.595862+03:00",
    "follow_default": false,
-   "full": true,
+   "full": false,
    "genre": "",
    "id": "bkp1087",
    "kind": "",
-   "last_seen": "2026-12-18T17:10:59.033510+03:00",
+   "last_seen": "2026-12-18T17:15:23.724769+03:00",
    "opens_at": null,
    "opens_pending": false,
    "portal_announced": true,
@@ -1893,8 +1904,8 @@
    "error": null,
    "items_count": 9,
    "last_change_at": "2026-11-17T17:32:54.435475+03:00",
-   "last_check_at": "2026-12-18T17:10:59.033510+03:00",
-   "last_ok_at": "2026-12-18T17:10:59.033510+03:00",
+   "last_check_at": "2026-12-18T17:15:23.724769+03:00",
+   "last_ok_at": "2026-12-18T17:15:23.724769+03:00",
    "name": "Başiskele Belediyesi",
    "ok": true,
    "warning": "Program haberi bulunamadı (başlık değişmiş olabilir)"
@@ -1904,7 +1915,7 @@
    "error": "PlayPagesFailing 7/7",
    "items_count": 5,
    "last_change_at": "2026-11-20T00:10:54.392953+03:00",
-   "last_check_at": "2026-12-18T17:10:59.033510+03:00",
+   "last_check_at": "2026-12-18T17:15:23.724769+03:00",
    "last_ok_at": "2026-11-20T09:45:53.148374+03:00",
    "name": "Biletinial",
    "ok": false
@@ -1914,8 +1925,8 @@
    "error": null,
    "items_count": 0,
    "last_change_at": "2026-11-28T14:00:58.195065+03:00",
-   "last_check_at": "2026-12-18T17:10:59.033510+03:00",
-   "last_ok_at": "2026-12-18T17:10:59.033510+03:00",
+   "last_check_at": "2026-12-18T17:15:23.724769+03:00",
+   "last_ok_at": "2026-12-18T17:15:23.724769+03:00",
    "name": "VKV Ford Otosan Gölcük",
    "ok": true
   }
