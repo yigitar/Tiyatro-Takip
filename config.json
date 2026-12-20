@@ -14,16 +14,19 @@
    "tag_overrides": {},
    "targets": [
     {
+     "allow_scattered": false,
      "id": "c",
      "name": "Çocuk",
-     "people": 2,
+     "people": 4,
+     "preferred_row": "D",
      "rule": {
       "days": null,
       "exclude_dates": [],
-      "from_time": null,
+      "from_time": "18:00",
       "overrides": {},
       "to_time": null
-     }
+     },
+     "seat_hold_timeout": 120
     }
    ]
   },
