@@ -9,6 +9,24 @@
  },
  "paused": false,
  "plays": {
+  "hayal-perdesi-karagoz-akillaniyor-kocaeli-sehir-tiyatrolari": {
+   "active": true,
+   "tag_overrides": {},
+   "targets": [
+    {
+     "id": "c",
+     "name": "Çocuk",
+     "people": 2,
+     "rule": {
+      "days": null,
+      "exclude_dates": [],
+      "from_time": null,
+      "overrides": {},
+      "to_time": null
+     }
+    }
+   ]
+  },
   "hic-kimsenin-oykusu-kocaeli-buyuksehir-sehir-tiyatrolari": {
    "active": false,
    "tag_overrides": {},
