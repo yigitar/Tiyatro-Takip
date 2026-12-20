@@ -4,8 +4,8 @@
  "claimed_by": "pc",
  "key": "REMOVED_PLAY:sebo-muzikali-kocaeli-sehir-tiyatrolari",
  "lease_until": "2026-12-20T14:38:43+03:00",
- "message_id": null,
+ "message_id": 230,
  "note": null,
- "sent_at": null,
- "status": "claimed"
+ "sent_at": "2026-12-20T14:37:59+03:00",
+ "status": "sent"
 }
