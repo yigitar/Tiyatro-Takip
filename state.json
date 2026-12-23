@@ -90,6 +90,7 @@
   "PORTAL_CHANGED:basiskele:fd95116ac2a0": "2026-11-18T15:45:53.559918+03:00",
   "PORTAL_CHANGED:basiskele:fe190c418a9b": "2026-11-18T15:25:55.371749+03:00",
   "PORTAL_NEW:basiskele:07f97cc68e": "2026-12-14T12:20:54.595862+03:00",
+  "PORTAL_NEW:basiskele:831376f92e": "2026-12-23T09:10:57.320921+03:00",
   "PORTAL_NEW:basiskele:8d4f80df0d": "2026-12-10T10:15:54.099779+03:00",
   "PORTAL_OPENED:basiskele:135f0539a480": "2026-11-18T11:21:05.563395+03:00",
   "PORTAL_SEATS:basiskele:1083:1": "2026-11-19T00:00:57.205275+03:00",
@@ -1312,6 +1313,16 @@
    "text": "ABİ BENİ EVERSENE (18 Ara 20:00) — yer açıldı: 1 boş",
    "title": "ABİ BENİ EVERSENE",
    "ts": "2026-12-18T17:50:56.540075+03:00"
+  },
+  {
+   "key": "PORTAL_NEW:basiskele:831376f92e:1088",
+   "kind": "PORTAL_NEW",
+   "row": "bkp1088",
+   "source": "basiskele",
+   "start": "2026-12-25T19:30:00+03:00",
+   "text": "Yeni etkinlik: EN GÜÇLÜ KİM COCUK TİYATROSU (25 Ara 19:30) · 465 boş",
+   "title": "EN GÜÇLÜ KİM COCUK TİYATROSU",
+   "ts": "2026-12-23T09:10:57.320921+03:00"
   }
  ],
  "meta": {
@@ -1380,10 +1391,10 @@
    "version": 1
   },
   "fetch_fail_since": "2026-11-20T09:50:53.423296+03:00",
-  "fetch_fail_streak": 9574,
+  "fetch_fail_streak": 9575,
   "last_daily": "2026-11-19",
   "last_daily_at": "2026-11-19T12:21:24.836744+03:00",
-  "last_scan": "2026-12-23T09:05:57.727225+03:00"
+  "last_scan": "2026-12-23T09:10:57.320921+03:00"
  },
  "outbox": [],
  "plays": {
@@ -1403,7 +1414,7 @@
    "duration_min": 45,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 9319,
+   "fail_streak": 9320,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Çocuk Oyunu",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1491,7 +1502,7 @@
    "duration_min": 70,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 8348,
+   "fail_streak": 8349,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Yetişkin Oyunu",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1566,7 +1577,7 @@
    "duration_min": 60,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 9319,
+   "fail_streak": 9320,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Fantastik",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1632,7 +1643,7 @@
    "duration_min": 130,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 9319,
+   "fail_streak": 9320,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Komedi",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1754,7 +1765,7 @@
    "duration_min": null,
    "ever_opened": true,
    "fail_since": "2026-11-17T20:05:54.412917+03:00",
-   "fail_streak": 8978,
+   "fail_streak": 8979,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Dram",
    "last_seen": "2026-11-17T20:00:55.750322+03:00",
@@ -1826,7 +1837,7 @@
    "duration_min": 90,
    "ever_opened": true,
    "fail_since": "2026-11-20T09:50:53.423296+03:00",
-   "fail_streak": 7238,
+   "fail_streak": 7239,
    "first_seen": "2026-11-13T10:31:26.691999+03:00",
    "genre": "Dram",
    "last_seen": "2026-11-20T09:45:53.148374+03:00",
@@ -1893,52 +1904,79 @@
  },
  "portals": {
   "basiskele": {
-   "empty": true,
+   "empty": false,
    "events": {
-    "1087": {
-     "closed_seen_at": "2026-12-18T17:45:58.108642+03:00",
-     "date": "18.12.2026",
-     "first_seen": "2026-12-14T12:20:54.595862+03:00",
-     "free": 4,
-     "gone_since": "2026-12-18T22:03:24.181203+03:00",
-     "id": "1087",
-     "last_seats_alert": "2026-12-18T17:50:56.540075+03:00",
-     "present": false,
-     "rec_id": "bkp1087",
-     "reserved": 586,
-     "seats_count": 7,
-     "start": "2026-12-18T20:00:00+03:00",
+    "1088": {
+     "date": "25.12.2026",
+     "first_seen": "2026-12-23T09:10:57.320921+03:00",
+     "free": 465,
+     "id": "1088",
+     "present": true,
+     "rec_id": "bkp1088",
+     "reserved": 125,
+     "start": "2026-12-25T19:30:00+03:00",
      "status": "open",
-     "time": "20:00",
-     "title": "ABİ BENİ EVERSENE",
+     "time": "19:30",
+     "title": "EN GÜÇLÜ KİM COCUK TİYATROSU",
      "total": 590,
-     "url": "https://rezervasyon.basiskele.bel.tr/etkinlik-d/0/1087/abi-beni-eversene.aspx",
+     "url": "https://rezervasyon.basiskele.bel.tr/etkinlik-d/0/1088/en-guclu-kim-cocuk-tiyatrosu.aspx",
      "venue": "Türkiye Yüzyılı Gençlik Merkezi"
     }
    },
    "fail_streak": 0,
    "first_seen": "2026-11-14T21:50:55.833989+03:00",
-   "item_keys": [],
-   "items": [],
-   "last_change": "2026-12-18T10:00:59.613297+03:00",
+   "item_keys": [
+    "eb4e637956"
+   ],
+   "items": [
+    {
+     "info": "EN GÜÇLÜ KİM COCUK TİYATROSU · 25.12 19:30 · Türkiye Yüzyılı Gençlik Merkezi · boş 465/590",
+     "title": "EN GÜÇLÜ KİM COCUK TİYATROSU",
+     "url": "https://rezervasyon.basiskele.bel.tr/etkinlik-d/0/1088/en-guclu-kim-cocuk-tiyatrosu.aspx"
+    }
+   ],
+   "last_change": "2026-12-23T09:10:57.320921+03:00",
    "last_changed_alert": "2026-11-18T15:50:53.965287+03:00",
-   "last_check": "2026-12-23T09:05:57.727225+03:00",
-   "lines": [],
+   "last_check": "2026-12-23T09:10:57.320921+03:00",
+   "lines": [
+    "EN GÜÇLÜ KİM COCUK TİYATROSU · 25.12 19:30 · Türkiye Yüzyılı Gençlik Merkezi · boş 465/590"
+   ],
    "mode": "structured",
    "name": "Başiskele Belediyesi rezervasyon",
-   "signature": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "signature": "0e3737951008b4f2e925fd76c2e2526bbebf6dee",
    "url": "https://rezervasyon.basiskele.bel.tr/etkinlikler"
   }
  },
- "source_events": {},
+ "source_events": {
+  "bkp1088": {
+   "audience": "Yetişkin",
+   "first_seen": "2026-12-23T09:10:57.320921+03:00",
+   "follow_default": false,
+   "full": false,
+   "genre": "",
+   "id": "bkp1088",
+   "kind": "",
+   "last_seen": "2026-12-23T09:10:57.320921+03:00",
+   "opens_at": null,
+   "opens_pending": false,
+   "portal_announced": true,
+   "portal_eid": "1088",
+   "source": "basiskele",
+   "start": "2026-12-25T19:30:00+03:00",
+   "title": "En Güçlü Kim Cocuk Tiyatrosu",
+   "url": "https://rezervasyon.basiskele.bel.tr/etkinlik-d/0/1088/en-guclu-kim-cocuk-tiyatrosu.aspx",
+   "venue": "Türkiye Yüzyılı Gençlik Merkezi",
+   "venue_derived": false
+  }
+ },
  "sources": {
   "basiskele": {
    "content_hash": "25b4f4638702d49e7b9da1cb53dda073aa29676f",
    "error": null,
    "items_count": 9,
    "last_change_at": "2026-11-17T17:32:54.435475+03:00",
-   "last_check_at": "2026-12-23T09:05:57.727225+03:00",
-   "last_ok_at": "2026-12-23T09:05:57.727225+03:00",
+   "last_check_at": "2026-12-23T09:10:57.320921+03:00",
+   "last_ok_at": "2026-12-23T09:10:57.320921+03:00",
    "name": "Başiskele Belediyesi",
    "ok": true,
    "warning": "Program haberi bulunamadı (başlık değişmiş olabilir)"
@@ -1948,7 +1986,7 @@
    "error": "PlayPagesFailing 10/10",
    "items_count": 5,
    "last_change_at": "2026-11-20T00:10:54.392953+03:00",
-   "last_check_at": "2026-12-23T09:05:57.727225+03:00",
+   "last_check_at": "2026-12-23T09:10:57.320921+03:00",
    "last_ok_at": "2026-11-20T09:45:53.148374+03:00",
    "name": "Biletinial",
    "ok": false
@@ -1958,8 +1996,8 @@
    "error": null,
    "items_count": 0,
    "last_change_at": "2026-11-28T14:00:58.195065+03:00",
-   "last_check_at": "2026-12-23T09:05:57.727225+03:00",
-   "last_ok_at": "2026-12-23T09:05:57.727225+03:00",
+   "last_check_at": "2026-12-23T09:10:57.320921+03:00",
+   "last_ok_at": "2026-12-23T09:10:57.320921+03:00",
    "name": "VKV Ford Otosan Gölcük",
    "ok": true
   }
