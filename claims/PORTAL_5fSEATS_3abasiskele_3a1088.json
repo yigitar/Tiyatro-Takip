@@ -4,8 +4,8 @@
  "claimed_by": "github",
  "key": "PORTAL_SEATS:basiskele:1088",
  "lease_until": "2026-12-25T19:02:15+03:00",
- "message_id": null,
+ "message_id": 348,
  "note": null,
- "sent_at": null,
- "status": "claimed"
+ "sent_at": "2026-12-25T19:01:31+03:00",
+ "status": "sent"
 }
