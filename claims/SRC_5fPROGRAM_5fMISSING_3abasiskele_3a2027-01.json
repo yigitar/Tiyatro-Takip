@@ -4,8 +4,8 @@
  "claimed_by": "github",
  "key": "SRC_PROGRAM_MISSING:basiskele:2027-01",
  "lease_until": "2027-01-01T00:02:11+03:00",
- "message_id": null,
+ "message_id": 377,
  "note": null,
- "sent_at": null,
- "status": "claimed"
+ "sent_at": "2027-01-01T00:01:27+03:00",
+ "status": "sent"
 }
